@@ -115,5 +115,7 @@ label decision_1:
         "Char2 is your soulmate"
     elif char3 > char1 and char3 > char1:
         "Char3 is your soulmate"
+    else:
+        "You have no soulmate"
     
     return
